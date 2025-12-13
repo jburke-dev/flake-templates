@@ -10,6 +10,12 @@ let
             A minimal flake using flake-parts and git-hooks.
           '';
         };
+        rust-stable = {
+          path = ./templates/rust-stable;
+          description = ''
+            A flake with rust tooling and package outputs using nix-cargo-integration.
+          '';
+        };
       };
     in
     {

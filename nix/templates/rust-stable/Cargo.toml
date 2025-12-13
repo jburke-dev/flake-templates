@@ -1,8 +1,8 @@
 [workspace]
 members = ["crates/my-crate"]
-[package]
-name = "rust-stable"
+resolver = "3"
+[workspace.package]
 version = "0.1.0"
 edition = "2024"
-
-[dependencies]
+authors = ["Johan Burke <jburke.create@gmail.com"]
+license = "MIT"
