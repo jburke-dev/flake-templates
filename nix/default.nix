@@ -2,6 +2,16 @@ inputs:
 let
   flakePart = inputs.flake-parts.lib.mkFlake { inherit inputs; } (
     { self, ... }:
+    let
+      templates = {
+        default = {
+          path = ./templates/default;
+          description = ''
+            A minimal flake using flake-parts and git-hooks.
+          '';
+        };
+      };
+    in
     {
       imports = [
         inputs.git-hooks-nix.flakeModule
@@ -13,7 +23,7 @@ let
         "x86_64-darwin"
         "aarch64-darwin"
       ];
-      flake = { inherit self; };
+      flake = { inherit templates; };
     }
   );
 in
