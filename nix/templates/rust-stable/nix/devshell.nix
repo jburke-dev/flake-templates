@@ -17,6 +17,7 @@
           commitizen.enable = true;
           nixfmt-rfc-style.enable = true;
           rustfmt.enable = true;
+          clippy.enable = true;
           markdownlint = {
             enable = true;
             settings.configuration = {
