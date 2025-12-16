@@ -16,6 +16,12 @@ let
             A flake with rust tooling and package outputs using nix-cargo-integration.
           '';
         };
+        k8s-manifests = {
+          path = ./templates/k8s-manifests;
+          description = ''
+            A flake with yaml linting and forgejo workflow for deploying k8s manifests.
+          '';
+        };
       };
     in
     {

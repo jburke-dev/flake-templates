@@ -1,0 +1,15 @@
+jobs:
+  deploy:
+    runs-on: native
+    steps:
+      - uses: actions/checkout@v6
+      - name: Apply manifests
+        run: kubectl apply -f manifests
+
+"on":
+  push:
+    branches:
+      - main
+    paths:
+      - manifests/**
+  workflow_dispatch: {}
