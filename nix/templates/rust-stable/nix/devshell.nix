@@ -15,7 +15,7 @@
         settings.hooks = {
           statix.enable = true;
           commitizen.enable = true;
-          nixfmt-rfc-style.enable = true;
+          nixfmt.enable = true;
           rustfmt.enable = true;
           clippy.enable = true;
           markdownlint = {
@@ -32,6 +32,7 @@
           config.pre-commit.devShell
           nciOutputs."project".devShell
         ];
+        packages = with pkgs; [ nil ];
       };
     };
 }

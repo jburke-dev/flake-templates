@@ -12,7 +12,7 @@
         settings.hooks = {
           statix.enable = true;
           commitizen.enable = true;
-          nixfmt-rfc-style.enable = true;
+          nixfmt.enable = true;
           yamllint = {
             enable = true;
             settings = {
@@ -38,7 +38,7 @@
           ${config.pre-commit.installationScript}
         '';
 
-        packages = config.pre-commit.settings.enabledPackages;
+        packages = with pkgs; config.pre-commit.settings.enabledPackages ++ [ nil ];
       };
     };
 }
