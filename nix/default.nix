@@ -22,6 +22,12 @@ let
             A flake with yaml linting and forgejo workflow for deploying k8s manifests.
           '';
         };
+        iac = {
+          path = ./templates/iac;
+          description = ''
+            A flake with IaC tooling for running workflows based on ansible and terraform.
+          '';
+        };
       };
     in
     {
